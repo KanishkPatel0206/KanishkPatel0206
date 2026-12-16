@@ -22,7 +22,7 @@
 </div>
 
 👋 About Me
-I'm a Mechanical Engineering undergraduate at IIT  , interested in the intersection of robotics, control, computer vision, and machine learning. I enjoy building simulations and software that connect algorithms to physical systems.
+I'm a Mechanical Engineering undergraduate at IIT Tirupati, interested in the intersection of robotics, control, computer vision, and machine learning. I enjoy building simulations and software that connect algorithms to physical systems.
 - 🦾 Robotics: ROS 2, robot kinematics, motion and trajectory simulation
 - 👁️ Computer vision: OpenCV, object detection, image-based pipelines
 - 🧠 Machine learning: Python, scikit-learn, PyTorch fundamentals
