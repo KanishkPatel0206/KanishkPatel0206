@@ -1,150 +1,88 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:06B6D4&height=190&section=header&text=Kanishk%20Patel&fontSize=46&fontColor=F8FAFC&animation=fadeIn&fontAlignY=35&desc=Robotics%20%7C%20Computer%20Vision%20%7C%20Simulation&descAlignY=58&descSize=17" width="100%" alt="Kanishk Patel — Robotics, Computer Vision and Simulation"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a5f,100:0d9488&height=170&section=header&text=Kanishk%20Patel&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Supply%20Chain%20Analytics%20%7C%20Optimization%20%7C%20Warehouse%20Automation&descAlignY=62&descSize=16" alt="Kanishk Patel Header" />
 
-<a href="https://kanishkpatel0206.github.io/Kanishk/index.html">
-  <img src="https://img.shields.io/badge/Explore%20My-Portfolio-0891B2?style=for-the-badge&logo=githubpages&logoColor=white" alt="Explore my portfolio"/>
-</a>
-<a href="https://github.com/KanishkPatel0206?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore-Projects-334155?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects"/>
-</a>
-<a href="mailto:kanishkpatel0206@gmail.com">
-  <img src="https://img.shields.io/badge/Contact-Email-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact by email"/>
-</a>
-
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=06B6D4&center=true&vCenter=true&width=720&lines=Building+robotics+and+simulation+projects;Exploring+ROS+2%2C+computer+vision+%26+control;Turning+engineering+ideas+into+working+systems" alt="A short introduction"/>
-
-
-
-
+[![Portfolio](https://img.shields.io/badge/Portfolio-kanishkpatel0206.github.io-0d9488?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kanishkpatel0206.github.io/Kanishk/index.html)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kanishk-patel-011338387/)
+[![Email](https://img.shields.io/badge/Email-kanishkpatel0206%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kanishkpatel0206@gmail.com)
 
 </div>
 
-👋 About Me
-I'm a Mechanical Engineering undergraduate at IIT Tirupati, interested in the intersection of robotics, control, computer vision, and machine learning. I enjoy building simulations and software that connect algorithms to physical systems.
-- 🦾 Robotics: ROS 2, robot kinematics, motion and trajectory simulation
-- 👁️ Computer vision: OpenCV, object detection, image-based pipelines
-- 🧠 Machine learning: Python, scikit-learn, PyTorch fundamentals
-- ⚙️ Engineering simulation: MATLAB, Simulink, Simscape and Gazebo
-- 🌱 Currently learning: C++, deeper control concepts and sensor integration
-- 🤝 Interested in: Robotics/automation projects, research opportunities and internships
-My goal: build autonomous systems where algorithms meet actuators.
+---
 
-🎓 Education
-Institution	Programme	Areas of interest
-IIT 	B.Tech, Mechanical Engineering — ongoing	Mechatronics, mechanisms, control and engineering simulation
-IIT Madras	BS in Data Science and Applications — coursework completed through the Foundation level (update status if this changes)	Python, statistics, data science and ML foundations
+## 👋 About Me
 
+I'm a **Mechanical Engineering undergraduate at IIT Tirupati** (earning an **A grade in Supply Chain Management**) and pursuing a **BS in Data Science & Applications at IIT Madras** (Foundation level completed, **6.88 CGPA**).
 
-🧰 Tools & Technologies
-Programming and data
+I build **data-driven systems where operations, optimization, and physical automation meet** — from benchmarked warehouse AGV route planning and multi-robot semantic mapping to computer vision and machine learning pipelines.
 
+- **Target roles:** Supply Chain Analytics, Demand & Inventory Planning, Logistics Optimization, Warehouse Automation internships
+- **Core strengths:** Quantitative problem solving, route & process modeling, Python automation, and translating engineering systems into measurable metrics
+- **Currently building:** Demand forecasting, inventory optimization (EOQ / safety stock), and vehicle routing (CVRP) case studies on public datasets
 
+---
 
+## 🎓 Education
 
+| Institution | Programme | Highlights |
+| :--- | :--- | :--- |
+| **IIT Tirupati** | B.Tech. in Mechanical Engineering (2024–2028) | **A grade in Supply Chain Management**; Statistics & Random Processes, Mechatronic System Design |
+| **IIT Madras** (Online) | BS in Data Science & Applications (2024–Present) | Foundation level completed (**6.88 CGPA**); Python, Statistics, Data Science & ML |
 
+---
 
-Robotics and simulation
+## 🧰 Tools & Technologies
 
+**Programming & Data**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square)
 
+**Warehouse Automation, Simulation & Vision**  
+![ROS 2](https://img.shields.io/badge/ROS%202-22314E?style=flat-square&logo=ros&logoColor=white)
+![PyBullet](https://img.shields.io/badge/PyBullet-0F172A?style=flat-square)
+![Gazebo](https://img.shields.io/badge/Gazebo-F58113?style=flat-square)
+![Webots](https://img.shields.io/badge/Webots-1C1C1C?style=flat-square)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-00FFFF?style=flat-square)
 
+**Tools & Engineering**  
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Simulink](https://img.shields.io/badge/Simulink-0076A8?style=flat-square)
 
+---
 
-Computer vision and ML
+## 🚀 Featured Projects
 
+| Project | Focus | Highlights |
+| :--- | :--- | :--- |
+| [**Warehouse AGV A\* Route Planning**](https://github.com/KanishkPatel0206/PyBullet_PathPlanning) | Intralogistics & Routing | 40×40 (20×20 m) PyBullet warehouse; **98% solve rate**, **1.00 ms median plan time**, **1.002× detour ratio** over 50 seeded layouts |
+| [**Multi-Robot Warehouse Mapping (`swarm_nav`)**](https://github.com/KanishkPatel0206/Multi-Robot-Warehouse-Exploration---Semantic-Mapping--swarm_nav-) | Warehouse Automation | Two-robot ROS 2 pipeline fusing YOLOv8 detections (boxes & shelves) with LiDAR/depth ranging in a shared world frame |
+| **Inter IIT × xTerra Robotics Challenge** | RL & Systems Optimization | Lead RL trainer on the DHAV-Hy 16-DoF wheeled quadruped; researched/pruned approaches & optimized seniors' designs in **MuJoCo-Warp / `rsl_rl` PPO** |
+| [**Synthetic CV Dataset Pipeline**](https://github.com/KanishkPatel0206/synthetic-cv-pipeline) | Vision Data Automation | Automated 3D rendering, bounding-box annotation, augmentation, and YOLO export via Trimesh & Pyrender |
+| [**Breast Cancer Classifier**](https://github.com/KanishkPatel0206/Logistic_Regression_in_python) | Supervised ML | Logistic regression reaching **97% test accuracy** with precision/recall, confusion matrix, and feature importance |
 
+---
 
-
-
-🚀 Featured Projects
-<table>
-<tr>
-<td width="50%" valign="top">
-
-🦾 2-DOF Arm with Camera Sensor
-ROS 2 simulation of a two-joint robotic arm with a camera sensor and trajectory-control experiments, using Gazebo and RViz2.
-
-Focus: robot description, simulation, ROS 2 topics and trajectory control.
-
-ROS 2 Python Gazebo RViz2
-</td>
-<td width="50%" valign="top">
-
-⚙️ Shaper Mechanism — Quick Return
-A Simscape Multibody model of a quick-return mechanism for exploring mechanism motion and kinematic behaviour.
-
-Focus: mechanical systems, multibody simulation and motion analysis.
-
-MATLAB Simscape Multibody
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-📐 MATLAB 2-DOF Arm Simulation
-A simulation project exploring two-joint arm motion and sine/square trajectory inputs.
-
-Focus: kinematics, trajectory inputs and simulation.
-
-MATLAB Simulink
-</td>
-<td width="50%" valign="top">
-
-🧪 Breast Cancer Classifier
-A logistic-regression classification project using the Wisconsin diagnostic dataset, with model evaluation and classification metrics.
-
-Focus: preprocessing, binary classification, confusion matrix and precision/recall.
-
-Python scikit-learn Machine Learning
-</td>
-</tr>
-</table>
+## 📈 GitHub Activity
 
 <div align="center">
-
-<a href="https://github.com/KanishkPatel0206?tab=repositories">
-  <img src="https://img.shields.io/badge/VIEW%20ALL%20REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories"/>
-</a>
-
+  <img height="155" src="https://github-readme-stats.vercel.app/api?username=KanishkPatel0206&show_icons=true&theme=tokyonight&hide_border=true" alt="Kanishk's GitHub Stats" />
+  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KanishkPatel0206&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 </div>
 
-🔭 Current Focus
-- Developing ROS 2 simulation and control skills through robotic-arm and rover projects.
-- Exploring computer-vision pipelines with OpenCV and YOLO-based object detection.
-- Strengthening foundations in robot kinematics, control systems and sensor integration.
-- Improving practical Python, C++ and simulation workflows.
-📈 GitHub Activity
-<div align="center">
+---
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=KanishkPatel0206&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KanishkPatel0206&layout=compact&hide_border=true&theme=transparent" alt="Most used languages"/>
+## 📫 Let's Connect
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Site-0d9488?style=flat-square)](https://kanishkpatel0206.github.io/Kanishk/index.html)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-kanishk--patel-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kanishk-patel-011338387/)
+[![Email](https://img.shields.io/badge/Email-kanishkpatel0206%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kanishkpatel0206@gmail.com)
 
-<img width="90%" src="https://streak-stats.demolab.com?user=KanishkPatel0206&hide_border=true&theme=transparent" alt="GitHub contribution streak"/>
-
-</div>
-
-Note: GitHub statistics and third-party badges may take time to load or may be temporarily unavailable. They are decorative summaries, not measures of project quality.
-
-📬 Let's Connect
-<div align="center">
-
-<a href="mailto:kanishkpatel0206@gmail.com">
-  <img src="https://img.shields.io/badge/Email-kanishkpatel0206%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<a href="https://github.com/KanishkPatel0206">
-  <img src="https://img.shields.io/badge/GitHub-KanishkPatel0206-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://kanishkpatel0206.github.io/kanishk-desktop/#coquette-desktop-portfolio">
-  <img src="https://img.shields.io/badge/Portfolio-Visit%20site-0891B2?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/>
-</a>
-
-</div>
-
-<div align="center">
-
-Thanks for visiting. Feel free to explore the repositories, share feedback, or reach out to collaborate.
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:06B6D4&height=100&section=footer" width="100%" alt=""/>
-
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d9488,50:1e3a5f,100:0f172a&height=90&section=footer" alt="Footer" />
