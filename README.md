@@ -62,11 +62,11 @@ I build **data-driven systems where operations, optimization, and physical autom
 
 | Project | Focus | Highlights |
 | :--- | :--- | :--- |
+| **Supply Chain Decision & Procurement Suite** *(5 Tools)* | Procurement, OR & Analytics | Unified desktop suite: **Reliability/Pareto 80/20** (`46% OTD`, Supplier 1 `83.7` vs. Supplier 5 `37.4`), **AHP** (`CR < 0.10`), **ANP** (`W^∞` feedback), **DEA** (CCR/BCC), and **MOMP/Goal Programming LP** (HiGHS) |
 | [**Warehouse AGV A\* Route Planning**](https://github.com/KanishkPatel0206/PyBullet_PathPlanning) | Intralogistics & Routing | 40×40 (20×20 m) PyBullet warehouse; **98% solve rate**, **1.00 ms median plan time**, **1.002× detour ratio** over 50 seeded layouts |
 | [**Multi-Robot Warehouse Mapping (`swarm_nav`)**](https://github.com/KanishkPatel0206/Multi-Robot-Warehouse-Exploration---Semantic-Mapping--swarm_nav-) | Warehouse Automation | Two-robot ROS 2 pipeline fusing YOLOv8 detections (boxes & shelves) with LiDAR/depth ranging in a shared world frame |
 | **Inter IIT × xTerra Robotics Challenge** | RL & Systems Optimization | Lead RL trainer on the DHAV-Hy 16-DoF wheeled quadruped; researched/pruned approaches & optimized seniors' designs in **MuJoCo-Warp / `rsl_rl` PPO** |
 | [**Synthetic CV Dataset Pipeline**](https://github.com/KanishkPatel0206/synthetic-cv-pipeline) | Vision Data Automation | Automated 3D rendering, bounding-box annotation, augmentation, and YOLO export via Trimesh & Pyrender |
-| [**Breast Cancer Classifier**](https://github.com/KanishkPatel0206/Logistic_Regression_in_python) | Supervised ML | Logistic regression reaching **97% test accuracy** with precision/recall, confusion matrix, and feature importance |
 
 ---
 
