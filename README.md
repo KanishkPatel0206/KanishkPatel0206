@@ -62,7 +62,8 @@ I build **data-driven systems where operations, optimization, and physical autom
 
 | Project | Focus | Highlights |
 | :--- | :--- | :--- |
-| **Supply Chain Decision & Procurement Suite** *(5 Tools)* | Procurement, OR & Analytics | Unified desktop suite: **Reliability/Pareto 80/20** (`46% OTD`, Supplier 1 `83.7` vs. Supplier 5 `37.4`), **AHP** (`CR < 0.10`), **ANP** (`W^∞` feedback), **DEA** (CCR/BCC), and **MOMP/Goal Programming LP** (HiGHS) |
+| [**Supply Chain Decision & Procurement Suite**](https://github.com/KanishkPatel0206/supply-chain-decision-suite) *(5 Tools)* | Procurement, OR & Analytics | Unified desktop suite: **Reliability/Pareto 80/20** (`46% OTD`, Supplier 1 `83.7` vs. Supplier 5 `37.4`), **AHP** (`CR < 0.10`), **ANP** (`W^∞` feedback), **DEA** (CCR/BCC), and **MOMP/Goal Programming LP** (HiGHS) |
+| [**Supply Chain Case Studies**](https://github.com/KanishkPatel0206/supply-chain-case-studies) | Working Capital & KPIs | Maruti Suzuki vs. Hyundai India FY2024–25 cash-to-cash cycles (**−3.58** vs. **−1.97 weeks**), turnover ratios, and ROE/ROA decomposition |
 | [**Warehouse AGV A\* Route Planning**](https://github.com/KanishkPatel0206/PyBullet_PathPlanning) | Intralogistics & Routing | 40×40 (20×20 m) PyBullet warehouse; **98% solve rate**, **1.00 ms median plan time**, **1.002× detour ratio** over 50 seeded layouts |
 | [**Multi-Robot Warehouse Mapping (`swarm_nav`)**](https://github.com/KanishkPatel0206/Multi-Robot-Warehouse-Exploration---Semantic-Mapping--swarm_nav-) | Warehouse Automation | Two-robot ROS 2 pipeline fusing YOLOv8 detections (boxes & shelves) with LiDAR/depth ranging in a shared world frame |
 | **Inter IIT × xTerra Robotics Challenge** | RL & Systems Optimization | Lead RL trainer on the DHAV-Hy 16-DoF wheeled quadruped; researched/pruned approaches & optimized seniors' designs in **MuJoCo-Warp / `rsl_rl` PPO** |
@@ -73,8 +74,8 @@ I build **data-driven systems where operations, optimization, and physical autom
 ## 📈 GitHub Activity
 
 <div align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=KanishkPatel0206&show_icons=true&theme=tokyonight&hide_border=true" alt="Kanishk's GitHub Stats" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KanishkPatel0206&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+  <img src="metrics.stats.svg" alt="GitHub activity statistics" width="48%" />
+  <img src="metrics.isocalendar.svg" alt="Calendar of GitHub contributions" width="48%" />
 </div>
 
 ---
