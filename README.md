@@ -12,7 +12,7 @@
 
 ## 👋 About Me
 
-I'm a **Mechanical Engineering undergraduate at IIT Tirupati** and pursuing a **BS in Data Science & Applications at IIT Madras** (Foundation level completed, **6.88 CGPA**).
+I'm a **Mechanical Engineering undergraduate at IIT Tirupati** and pursuing a **BS in Data Science & Applications at IIT Madras**.
 
 I build **data-driven systems where operations, optimization, and physical automation meet** — from benchmarked warehouse AGV route planning and multi-robot semantic mapping to computer vision and machine learning pipelines.
 
@@ -27,7 +27,7 @@ I build **data-driven systems where operations, optimization, and physical autom
 | Institution | Programme | Highlights |
 | :--- | :--- | :--- |
 | **IIT Tirupati** | B.Tech. in Mechanical Engineering (2024–2028) | Supply Chain Management, Statistics & Random Processes, Mechatronic System Design |
-| **IIT Madras** (Online) | BS in Data Science & Applications (2024–Present) | Foundation level completed (**6.88 CGPA**); Python, Statistics, Data Science & ML |
+| **IIT Madras** (Online) | BS in Data Science & Applications (2024–Present) | Python, Statistics, Data Science & ML |
 
 ---
 
