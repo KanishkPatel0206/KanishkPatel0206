@@ -4,7 +4,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-kanishkpatel0206.github.io-0d9488?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kanishkpatel0206.github.io/Kanishk/index.html)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kanishk-patel-011338387/)
-[![Email](https://img.shields.io/badge/Email-kanishkpatel0206%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kanishkpatel0206@gmail.com)
+[![Email](https://img.shields.io/badge/Email-kanishknp02%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kanishknp02@gmail.com)
 
 </div>
 
@@ -84,6 +84,6 @@ I build **data-driven systems where operations, optimization, and physical autom
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Site-0d9488?style=flat-square)](https://kanishkpatel0206.github.io/Kanishk/index.html)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-kanishk--patel-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kanishk-patel-011338387/)
-[![Email](https://img.shields.io/badge/Email-kanishkpatel0206%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kanishkpatel0206@gmail.com)
+[![Email](https://img.shields.io/badge/Email-kanishknp02%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kanishknp02@gmail.com)
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d9488,50:1e3a5f,100:0f172a&height=90&section=footer" alt="Footer" />
