@@ -17,8 +17,8 @@ I'm a **Mechanical Engineering undergraduate at IIT Tirupati** and pursuing a **
 I build **data-driven systems where operations, optimization, and physical automation meet** — from multi-echelon MILP network design and procurement decision tooling to working-capital benchmarks and warehouse automation.
 
 - **Target roles:** Supply Chain Analytics, Demand & Inventory Planning, Logistics Optimization, Warehouse Automation internships
-- **Core strengths:** MILP network design, procurement optimization (AHP/ANP/DEA/LP), working-capital KPI benchmarking, Python/SQL analytics, and warehouse automation
-- **Currently building:** Power BI / Tableau Public dashboards with multi-table SQL analytics, and preparing for upcoming **Industrial Operations Research** and **Project Management** coursework
+- **Core strengths:** AHP / ANP decision modeling, Python automation, and warehouse robotics
+- **Currently learning:** SQL, MILP network design, DEA / MOMP optimization, working-capital analysis, Power BI / Tableau Public dashboards, and preparing for upcoming **Industrial Operations Research** and **Project Management** coursework
 
 ---
 
@@ -35,7 +35,6 @@ I build **data-driven systems where operations, optimization, and physical autom
 
 **Programming, Optimization & Data**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL_(SQLite)-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy_(HiGHS)-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
@@ -66,7 +65,7 @@ I build **data-driven systems where operations, optimization, and physical autom
 | Project | Focus | Highlights |
 | :--- | :--- | :--- |
 | [**India Multi-Echelon Facility Location & Network Design**](https://github.com/KanishkPatel0206/facility-location-network-design) · [**Live Atlas**](https://kanishkpatel0206.github.io/Kanishk/demos/facility-location/) | Network Design & MILP | Exact 3-echelon MILP (8 suppliers, 3 plants, 11 DCs, 12 cities): **₹25.97 Cr/yr** baseline cutting avg last-mile to **310 km**, 200-run Monte Carlo robustness (**Howrah 78%** vs. Cuttack 18%), 6 SQLite/SQL queries, offline interactive map (**18/18 tests**) |
-| [**Supply Chain Decision & Procurement Suite**](https://github.com/KanishkPatel0206/supply-chain-decision-suite) *(5 Tools)* | Procurement, OR & Analytics | Unified desktop suite: **Reliability/Pareto 80/20** (`46% OTD`, Supplier 1 `83.7` vs. Supplier 5 `37.4`), **AHP** (`CR < 0.10`), **ANP** (`W^∞` feedback), **DEA** (CCR/BCC), and **MOMP/Goal Programming LP** (HiGHS, **7/7 tests**) |
+| [**Supply Chain Decision & Procurement Suite**](https://github.com/KanishkPatel0206/supply-chain-decision-suite) | Procurement, OR & Analytics | Unified desktop workbench: **AHP** (`CR < 0.10`), **ANP** (`W^∞` feedback), **DEA** (CCR/BCC), and **MOMP/Goal Programming LP** (HiGHS, **7/7 tests**) |
 | [**Supply Chain Case Studies**](https://github.com/KanishkPatel0206/supply-chain-case-studies) | Working Capital & KPIs | Maruti Suzuki vs. Hyundai India FY2024–25 cash-to-cash cycles (**−3.58** vs. **−1.97 weeks**), turnover ratios, and ROE/ROA decomposition |
 | [**Warehouse AGV A\* Route Planning**](https://github.com/KanishkPatel0206/PyBullet_PathPlanning) | Intralogistics & Routing | 40×40 (20×20 m) PyBullet warehouse; route found in **96.5% of 1,000 random layouts** (shelves block the rest), **about 1 ms median plan time**, **1.004× detour ratio** |
 | [**Multi-Robot Warehouse Mapping (`swarm_nav`)**](https://github.com/KanishkPatel0206/Multi-Robot-Warehouse-Exploration---Semantic-Mapping--swarm_nav-) | Warehouse Automation | Two-robot ROS 2 pipeline fusing YOLOv8 detections (boxes & shelves) with LiDAR/depth ranging in a shared world frame |
